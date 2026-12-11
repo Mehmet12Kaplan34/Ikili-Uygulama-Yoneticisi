@@ -1,0 +1,1 @@
+# Ikili-Uygulama-Yoneticisi
